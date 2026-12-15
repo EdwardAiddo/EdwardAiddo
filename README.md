@@ -1,133 +1,218 @@
-
-
-\<div align="center">
-
 # Edward K. Aiddo
 
-### Full-Stack Developer · Computer Science Student
-
-**Building software, exploring systems, and turning ideas into reality.**
-
-\<br/>
-
-\<a href="[https://github.com/EdwardAiddo](https://github.com/EdwardAiddo)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-EdwardAiddo-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-EdwardAiddo-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://github.com/EdwardAiddo?tab=repositories](https://github.com/EdwardAiddo?tab=repositories)">
-&#x20; \<img src="[https://img.shields.io/badge/Projects-Explore-20C997?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Projects-Explore-20C997?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-
-\<br/>\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101820,50:102E29,100:20C997&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:101820,50:102E29,100:20C997\&height=3\&section=header)" width="100%" />
-
-\</div>
-
-## `whoami`
-
-```js
-const edward = {
-  role: "Full-Stack Developer",
-  education: "Computer Science @ University of Bologna",
-  currentlyWorkingAt: "Spindox",
-  industry: "Automotive Software",
-  interests: [
-    "Software Engineering",
-    "Backend & Distributed Systems",
-    "Cloud Infrastructure",
-    "SpaceTech & Aerospace"
-  ],
-  mindset: "Learn. Build. Improve. Repeat."
-};
+```{=html}
+<p align="center">
+```
+`<samp>`{=html}AMBITION × CURIOSITY × A LITTLE CHAOS`</samp>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<img src="https://capsule-render.vercel.app/api?type=rect&color=A8C99A&height=3&section=header" width="100%" />`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<br>`{=html} `<strong>`{=html}Somewhere between writing code,
+overthinking ideas, and figuring things out.`</strong>`{=html}
+`<br>`{=html}`<br>`{=html} `<samp>`{=html}Computer Science student ·
+Software developer · Perpetually curious human`</samp>`{=html}
+`<br>`{=html}`<br>`{=html}
+`<a href="https://github.com/EdwardAiddo">`{=html}GITHUB`</a>`{=html}  
+✳   `<a href="YOUR_LINKEDIN_URL">`{=html}LINKEDIN`</a>`{=html}
+`<br>`{=html}`<br>`{=html}
+```{=html}
+</p>
 ```
 
-I'm a developer passionate about building practical, scalable software — from user-facing applications to backend services and cloud infrastructure.
+------------------------------------------------------------------------
 
-Currently working at **Spindox**, contributing to enterprise automotive software projects while pursuing Computer Science at the University of Bologna.
+### 01 / A little about me
 
-I enjoy understanding how systems work under the hood, solving real-world engineering problems, and continuously expanding my technical horizons.
+I'm Edward.
 
-## `what I work with`
+My story has taken me between **Ghana and Italy**, and I'm currently
+studying Computer Science at the **University of Bologna** while working
+as a software developer at **Spindox**, on automotive software projects.
 
-\<div align="center">
+I like understanding how things work --- and then figuring out how to
+make them work better.
 
-### Languages & Development
+I'm interested in software engineering, the web, backend systems,
+databases, cloud infrastructure and pretty much anything that makes me
+stop and think:
 
-\<img src="[https://skillicons.dev/icons?i=js,html,css,vue,react,nodejs,express,nestjs&theme=dark](https://skillicons.dev/icons?i=js,html,css,vue,react,nodejs,express,nestjs\&theme=dark)" />
+*"Wait... could we actually build that?"*
 
-### Databases & Infrastructure
+I have a tendency to start with one idea, discover five more along the
+way, and somehow end up learning something completely unexpected.
 
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,docker,aws,kubernetes,terraform,git,linux&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,docker,aws,kubernetes,terraform,git,linux\&theme=dark)" />
+That's probably the chaos part.
 
-\</div>
+------------------------------------------------------------------------
 
-## `selected.projects`
+### 02 / Currently somewhere in the process of...
 
-\<table> \<tr> \<td width="50%" valign="top">
+  ------------------ --------------------------------------------------------
+  `STUDYING`         Computer Science @ University of Bologna
 
-### \<a href="[https://github.com/EdwardAiddo/project-1-todo-list](https://github.com/EdwardAiddo/project-1-todo-list)">01 / To-Do List\</a>
+  `BUILDING`         UniBo AI --- an AI-powered assistant for university
+                     study resources
 
-Full-stack task management application.
+  `WORKING`          Software development @ Spindox
 
-**Built with**
+  `EXPLORING`        Backend engineering, cloud infrastructure & distributed
+                     systems
 
-Vue.js · Express.js · MySQL
+  `THINKING ABOUT`   Space, technology, entrepreneurship & what to build next
+  ------------------ --------------------------------------------------------
 
-REST API, CRUD operations and database integration.
+------------------------------------------------------------------------
 
-\</td> \<td width="50%" valign="top">
+### 03 / The developer side
 
-### \<a href="[https://github.com/EdwardAiddo/project-2-personal-finance-management](https://github.com/EdwardAiddo/project-2-personal-finance-management)">02 / Personal Finance\</a>
+I enjoy building things that actually do something useful. My strongest
+interests are web development, backend systems and the infrastructure
+behind applications.
 
-Full-stack personal finance management application.
+**Things I've worked with**
 
-**Built with**
+`JavaScript` · `Vue.js` · `Node.js` · `Express` · `NestJS` · `MySQL` ·
+`PostgreSQL` · `REST APIs` · `WebSockets`
 
-Vue 3 · Express.js · MySQL
+**Things I'm exploring**
 
-Expense tracking, categories, filtering and statistics.
+`React` · `AWS` · `Docker` · `Kubernetes` · `Terraform` ·
+`Cloud Architecture`
 
-\</td> \</tr> \</table>
+I'm still figuring out my favourite tools and workflows. I care more
+about understanding the problem than picking a trendy stack.
 
-### Open Source
+------------------------------------------------------------------------
 
-\<a href="[https://github.com/EdwardAiddo/hikari_hacktoberfest_2026](https://github.com/EdwardAiddo/hikari_hacktoberfest_2026)">Hikari — Hacktoberfest 2026\</a>
+### 04 / Outside the terminal
 
-Contributing to open-source accessibility improvements.
+```{=html}
+<details>
+```
+```{=html}
+<summary>
+```
+`<strong>`{=html}♫ Music`</strong>`{=html} --- genre? what's that?
+```{=html}
+</summary>
+```
+I listen to pretty much everything. If it sounds good to me, it's going
+on the playlist.
 
-## `currently.exploring`
+No genre loyalty. Only good music.
+```{=html}
+</details>
+```
+```{=html}
+<details>
+```
+```{=html}
+<summary>
+```
+`<strong>`{=html}⚽ Football`</strong>`{=html} --- two clubs, plenty of
+opinions
+```{=html}
+</summary>
+```
+**AC Milan** ❤️🖤
 
-- Building robust backend architectures and distributed systems.
-- Deepening my knowledge of AWS, Kubernetes and cloud-native development.
-- Exploring AI engineering and intelligent software systems.
-- Discovering opportunities at the intersection of software engineering and SpaceTech.
+**FC Barcelona** 🔵🔴
 
-## `github.activity`
+Football is football. The debates are inevitable.
+```{=html}
+</details>
+```
+```{=html}
+<details>
+```
+```{=html}
+<summary>
+```
+`<strong>`{=html}✦ Space`</strong>`{=html} --- looking a little further
+```{=html}
+</summary>
+```
+Space, astronomy, exploration and the technology that gets us there.
 
-\<div align="center">
+There's something fascinating about working on software down here while
+wondering what humanity might build out there.
+```{=html}
+</details>
+```
+```{=html}
+<details>
+```
+```{=html}
+<summary>
+```
+`<strong>`{=html}📷 Photography`</strong>`{=html} --- noticing the
+details
+```{=html}
+</summary>
+```
+I like capturing moments, perspectives and little details that are easy
+to overlook.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=EdwardAiddo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=20C997&icon_color=20C997&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=EdwardAiddo\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=20C997\&icon_color=20C997\&text_color=C9D1D9\&rank_icon=github)" />
+Sometimes you just need to look at things differently.
+```{=html}
+</details>
+```
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=EdwardAiddo&layout=compact&hide_border=true&bg_color=0D1117&title_color=20C997&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=EdwardAiddo\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=20C997\&text_color=C9D1D9)" />
+------------------------------------------------------------------------
 
-\<br/>
+### 05 / The bigger picture
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=EdwardAiddo&theme=github-dark-blue&hide_border=true&background=0D1117&ring=20C997&fire=20C997&currStreakLabel=20C997](https://streak-stats.demolab.com?user=EdwardAiddo\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=20C997\&fire=20C997\&currStreakLabel=20C997)" />
+I don't have everything figured out. That's kind of the point.
 
-\</div>
+I want to become a great software engineer, work on meaningful
+technology, explore different places and eventually build something of
+my own.
 
----
+I'm especially curious about the intersection of software, AI,
+infrastructure and space technology.
 
-\<div align="center">
+The long-term plan? Keep learning, keep building, and see how far
+curiosity can take me.
 
-### Always building. Always learning.
+------------------------------------------------------------------------
 
-*Interested in collaborating on interesting engineering projects? Let's connect.*
+### 06 / A few things to remember
 
-\<a href="[https://github.com/EdwardAiddo](https://github.com/EdwardAiddo)">   \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20build%20something-20C997?style=for-the-badge&logo=github&logoColor=white" /> \</a>
+``` js
+const edward = {
+  personality: ["ambitious", "chaotic", "curious"],
+  operatingSystem: "probably too many browser tabs",
+  currentStatus: "building something",
+  favouriteQuestion: "what if?",
+  lifePhilosophy: "figure it out along the way"
+};
 
-\<br/>\<br/>
+while (true) {
+  learn();
+  build();
+  breakThings();
+  fixThings();
+  repeat();
+}
+```
 
-\<sub>Designed & maintained by Edward K. Aiddo · 2026\</sub>
-
-\</div>
+```{=html}
+<p align="center">
+```
+`<br>`{=html} `<samp>`{=html}MADE WITH CURIOSITY, A BIT OF CHAOS, AND
+TOO MUCH COFFEE.`</samp>`{=html} `<br>`{=html}`<br>`{=html}
+`<img src="https://capsule-render.vercel.app/api?type=rect&color=A8C99A&height=3&section=footer" width="100%" />`{=html}
+`<br>`{=html} `<sub>`{=html}© Edward K. Aiddo · 2026`</sub>`{=html}
+```{=html}
+</p>
+```
