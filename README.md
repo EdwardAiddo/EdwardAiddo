@@ -14,7 +14,7 @@
 
 I'm Edward.
 
-My story has taken me between **Ghana and Italy**, and I'm currently studying Computer Science at the **University of Bologna** while working as a software developer at **Spindox**, on automotive software projects.
+I'm currently studying Computer Science at the **University of Bologna** while working as a software developer at **Spindox**, on automotive software projects.
 
 I like understanding how things work — and then figuring out how to make them work better.
 
