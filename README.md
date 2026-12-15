@@ -3,7 +3,7 @@
 <p align="center">
   <samp>AMBITION × CURIOSITY × A LITTLE CHAOS</samp><br>
   <img src="[https://capsule-render.vercel.app/api?type=rect&color=A8C99A&height=3&section=header](https://capsule-render.vercel.app/api?type=rect&color=A8C99A&height=3&section=header)" width="100%" alt="" /><br><br>
-  <strong>Somewhere between writing code, overthinking ideas, and figuring things out.</strong><br><br>
+  <strong>Somewhere between writing code, overthinking ideas and figuring things out.</strong><br><br>
   <samp>Computer Science student · Software developer · Perpetually curious human</samp><br><br>
   <a href="[https://github.com/EdwardAiddo](https://github.com/EdwardAiddo)">GITHUB</a> &nbsp; ✳ &nbsp; <a href="https://www.linkedin.com/in/edward-k-aiddo-4a7077398/">LINKEDIN</a>
 </p>
@@ -33,7 +33,7 @@ That's probably the chaos part.
 | Status | Focus |
 | :--- | :--- |
 | `STUDYING` | Computer Science @ University of Bologna |
-| `BUILDING` | UniBo AI — an AI-powered assistant for university study resources |
+| `BUILDING` | Personal projects, experiments & new ideas |
 | `WORKING` | Software development @ Spindox |
 | `EXPLORING` | Backend engineering, cloud infrastructure & distributed systems |
 | `THINKING ABOUT` | Space, technology, entrepreneurship & what to build next |
