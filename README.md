@@ -17,7 +17,7 @@
   <samp>Computer Science student · Software developer · Perpetually curious human</samp><br><br>
   <samp>[ <a href="https://github.com/EdwardAiddo">↗ GITHUB</a> ]</samp>
   &nbsp;&nbsp;&nbsp;✳&nbsp;&nbsp;&nbsp;
-  <samp>[ <a href="YOUR_LINKEDIN_URL">↗ LINKEDIN</a> ]</samp>
+  <samp>[ <a href="https://www.linkedin.com/in/edward-k-aiddo-4a7077398/">↗ LINKEDIN</a> ]</samp>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=A8C99A&height=2&section=header" width="100%" alt="" />
