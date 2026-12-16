@@ -1,15 +1,5 @@
 <p align="center">
-  <samp>INDEX // 00 — PERSONAL README</samp>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=A8C99A&height=2&section=header" width="100%" alt="" />
-
-<h1 align="center">Edward K. Aiddo</h1>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3400&pause=1400&color=A8C99A&center=true&vCenter=true&width=480&height=26&lines=AMBITION+%C3%97+CURIOSITY+%C3%97+A+LITTLE+CHAOS" alt="AMBITION × CURIOSITY × A LITTLE CHAOS" />
-  </a>
+  <img src="./assets/header-hud.svg" width="100%" alt="Edward K. Aiddo — Ambition × Curiosity × A Little Chaos" />
 </p>
 
 <p align="center">
@@ -17,12 +7,12 @@
   <samp>Computer Science student · Software developer · Perpetually curious human</samp><br><br>
   <samp>[ <a href="https://github.com/EdwardAiddo">↗ GITHUB</a> ]</samp>
   &nbsp;&nbsp;&nbsp;✳&nbsp;&nbsp;&nbsp;
-  <samp>[ <a href="https://www.linkedin.com/in/edward-k-aiddo-4a7077398/">↗ LINKEDIN</a> ]</samp>
+  <samp>[ <a href="YOUR_LINKEDIN_URL">↗ LINKEDIN</a> ]</samp>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=A8C99A&height=2&section=header" width="100%" alt="" />
-
-<br>
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 <table>
   <tr>
@@ -59,7 +49,9 @@
   </tr>
 </table>
 
-<br>
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 ### `03 /` The developer side
 
@@ -85,9 +77,9 @@ I enjoy building things that actually do something useful. My strongest interest
 
 I'm still figuring out my favourite tools and workflows. I care more about understanding the problem than picking a trendy stack.
 
-<br>
-
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 ### `04 /` Outside the terminal
 
@@ -131,9 +123,9 @@ I'm still figuring out my favourite tools and workflows. I care more about under
   </tr>
 </table>
 
-<br>
-
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 ### `05 /` The bigger picture
 
@@ -145,9 +137,9 @@ I'm especially curious about the intersection of software, AI, infrastructure an
 
 The long-term plan? Keep learning, keep building, and see how far curiosity can take me.
 
-<br>
-
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 ### `06 /` A few things to remember
 
@@ -169,3 +161,10 @@ while (true) {
   fixThings();
   repeat();
 }
+```
+
+<br>
+
+<p align="center">
+  <img src="./assets/footer-hud.svg" width="100%" alt="Made with curiosity, a bit of chaos, and too much hot chocolate." />
+</p>
