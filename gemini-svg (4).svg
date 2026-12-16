@@ -1,0 +1,10 @@
+<svg width="860" height="72" viewBox="0 0 860 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .mono { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #A8C99A; letter-spacing: 2px; }
+    .copy { font: 400 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #7d8590; letter-spacing: 1px; }
+  </style>
+  <line x1="0" y1="8" x2="860" y2="8" stroke="#A8C99A" stroke-opacity="0.35" stroke-width="1" />
+  <rect x="415" y="6" width="30" height="4" fill="#A8C99A" />
+  <text x="430" y="36" text-anchor="middle" class="mono">MADE WITH CURIOSITY, A BIT OF CHAOS, AND TOO MUCH HOT CHOCOLATE.</text>
+  <text x="430" y="58" text-anchor="middle" class="copy">EOF // © EDWARD K. AIDDO · 2026</text>
+</svg>

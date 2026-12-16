@@ -1,0 +1,34 @@
+<svg width="860" height="190" viewBox="0 0 860 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 700 38px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #888888; letter-spacing: -0.5px; }
+    .mono { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #A8C99A; letter-spacing: 2.5px; }
+    .sub { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #7d8590; letter-spacing: 1.5px; }
+    @media (prefers-color-scheme: dark) { .title { fill: #f0f6fc; } }
+    @media (prefers-color-scheme: light) { .title { fill: #1f2328; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .dot { animation: pulse 2.4s infinite ease-in-out; }
+  </style>
+
+  
+  <rect x="1" y="1" width="858" height="188" rx="10" stroke="#A8C99A" stroke-opacity="0.35" stroke-width="1" />
+
+  
+  <path d="M16 1V16H1" stroke="#A8C99A" stroke-width="1.5" />
+  <path d="M844 1V16H859" stroke="#A8C99A" stroke-width="1.5" />
+  <path d="M16 189V174H1" stroke="#A8C99A" stroke-width="1.5" />
+  <path d="M844 189V174H859" stroke="#A8C99A" stroke-width="1.5" />
+
+  
+  <circle cx="34" cy="28" r="4" fill="#A8C99A" class="dot" />
+  <text x="46" y="32" class="sub">SYS.PROFILE // REV.2026</text>
+  <text x="826" y="32" text-anchor="end" class="sub">STATUS: BUILDING</text>
+  <line x1="24" y1="46" x2="836" y2="46" stroke="#A8C99A" stroke-opacity="0.2" stroke-width="1" />
+
+  
+  <text x="430" y="106" text-anchor="middle" class="title">Edward K. Aiddo</text>
+  <text x="430" y="138" text-anchor="middle" class="mono">AMBITION × CURIOSITY × A LITTLE CHAOS</text>
+
+  
+  <line x1="330" y1="162" x2="530" y2="162" stroke="#A8C99A" stroke-opacity="0.4" stroke-width="1" />
+  <rect x="426" y="159" width="8" height="6" fill="#A8C99A" />
+</svg>
